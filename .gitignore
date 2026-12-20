@@ -1,0 +1,22 @@
+# NUNCA publicar o corpus nem produtos derivados dele
+corpus/
+Corpus/
+Lotes/
+lotes/
+_controle/
+00_lote0_piloto/
+01A_*/
+01B_*/
+02_recorte/
+03_categorizacao_a_priori/
+04A_*/
+04B_*/
+05_supervisao/
+06_curadoria/
+07_concordancia/
+*.xlsx
+*.xls
+*.csv
+!templates/*.csv
+.DS_Store
+~$*
