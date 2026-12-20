@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite-o como abaixo e cite também as obras metodológicas de base."
+title: "Análise de conteúdo de Bardin com agentes: pipeline com validação humana"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Fortunato
+    given-names: Wellington
+license: MIT
+repository-code: "https://github.com/well-fort/analise-conteudo-bardin-agentes"
+abstract: "Conjunto de instruções (skills) para executar, com apoio de IA e validação humana, as etapas de uma análise de conteúdo categorial de Bardin sobre corpora de comentários."
+keywords:
+  - análise de conteúdo
+  - Bardin
+  - codificação assistida por IA
